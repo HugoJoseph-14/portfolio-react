@@ -1,0 +1,24 @@
+.customer {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 16px;
+  text-align: left;
+}
+
+.name {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.text {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.customer-card {
+  text-align: center;
+}
