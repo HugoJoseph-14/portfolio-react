@@ -1,10 +1,18 @@
-import Customer from "./components/Customer";
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Portfolio from "./pages/Portfolio";
 
 function App() {
   return (
     <>
-      <Customer name="José pinto" phone="81 98888 8888" adress="casa 2" />
-      <Customer name="Marcos" phone="81 97777 7777" adress="casa 9" />
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/sobre" element={<About />} />
+        <Route path="/portfolio" element={<Portfolio />} />
+      </Routes>
     </>
   );
 }

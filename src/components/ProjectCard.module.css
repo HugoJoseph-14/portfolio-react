@@ -1,0 +1,29 @@
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.discipline {
+  display: inline-block;
+  background-color: #4f9dff;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.links {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.links a {
+  color: #4f9dff;
+  text-decoration: none;
+  font-weight: 500;
+}
